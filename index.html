@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Toilet Race • The Porcelain Sprint</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#09152a;color:white;font:16px system-ui;display:grid;place-items:center;min-height:100dvh}
+main{width:min(96vw,57vh,480px);padding:10px 0}
+header,footer,.bar{display:flex;align-items:center;justify-content:space-between;gap:8px}
+h1{font:italic 1000 clamp(20px,4vh,36px) Arial;margin:0;letter-spacing:-1px}em{color:#bcfa4b}
+small{font:bold 12px monospace;color:#91c7de}
+section{position:relative;margin:10px 0;overflow:hidden;border-radius:20px}
+canvas{display:block;width:100%}
+.bar{position:absolute;inset:10px 10px auto;background:#071730eb;border-radius:12px;padding:10px 14px;font:bold 15px monospace}
+article{position:absolute;top:31%;left:7%;width:86%;background:#0b1c39f7;text-align:center;padding:5%;border-radius:18px;border:2px solid #61ecff}
+h2{font:italic 900 clamp(20px,3.8vh,34px) Arial;margin:6px 0}
+p{font-size:clamp(12px,1.9vh,16px);color:#ccdeef;margin:8px auto 16px}
+button{border:none;background:#203956;color:white;padding:13px;border-radius:12px;font:bold 16px Arial;flex:1;cursor:pointer;touch-action:none;user-select:none}
+button:active{background:#417798}#go,#use{background:#bcfa4b;color:#09152a;min-width:45%}
+#use:disabled{background:#2a4562;color:#bfd0de}
+</style>
+<main>
+<header><h1>TOILET <em>RACE</em></h1><small id="best"></small></header>
+<section>
+<canvas width="480" height="660" aria-label="Steer the racing toilet around orange cones"></canvas>
+<div class="bar"><span id="time"></span><em id="status"></em><span id="distance"></span></div>
+<article><small>01 &nbsp; / &nbsp; PORCELAIN SPRINT</small><h2>BEAT THE CLOCK</h2>
+<p>Dodge cones and grab mystery cubes.<br>Steer with ← → or A/D. Space uses an item.<br>On touchscreens use the buttons below.</p>
+<button id="go">Start race</button></article>
+</section>
+<footer><button id="left" aria-label="Left">◀</button><button id="use">Item</button><button id="right" aria-label="Right">▶</button></footer>
+</main>
+<script src="engine.js"></script><script src="game.js"></script></html>
